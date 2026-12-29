@@ -1,0 +1,134 @@
+{
+  "generated_at": "2026-12-29T02:11:20Z",
+  "raw_dir": "D:\\trash-datasets\\trashnet\\raw\\dataset-resized",
+  "output_dir": "clean",
+  "output_size": [
+    256,
+    256
+  ],
+  "near_dup_threshold": 1,
+  "jpeg_quality": 95,
+  "total_raw_files": 2527,
+  "total_kept": 2509,
+  "total_corrupted": 0,
+  "total_duplicate": 3,
+  "total_near_duplicate": 15,
+  "per_class": {
+    "cardboard": {
+      "raw_files": 403,
+      "kept": 402,
+      "corrupted": 0,
+      "duplicate": 0,
+      "near_duplicate": 1
+    },
+    "glass": {
+      "raw_files": 501,
+      "kept": 501,
+      "corrupted": 0,
+      "duplicate": 0,
+      "near_duplicate": 0
+    },
+    "metal": {
+      "raw_files": 410,
+      "kept": 408,
+      "corrupted": 0,
+      "duplicate": 1,
+      "near_duplicate": 1
+    },
+    "paper": {
+      "raw_files": 594,
+      "kept": 582,
+      "corrupted": 0,
+      "duplicate": 0,
+      "near_duplicate": 12
+    },
+    "plastic": {
+      "raw_files": 482,
+      "kept": 479,
+      "corrupted": 0,
+      "duplicate": 2,
+      "near_duplicate": 1
+    },
+    "trash": {
+      "raw_files": 137,
+      "kept": 137,
+      "corrupted": 0,
+      "duplicate": 0,
+      "near_duplicate": 0
+    }
+  },
+  "rejected_examples": [
+    {
+      "file": "cardboard/cardboard221.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "metal/metal91.jpg",
+      "reason": "SHA-256 精确重复"
+    },
+    {
+      "file": "metal/metal394.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper50.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper110.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper239.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper277.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper284.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper308.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper385.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper390.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper451.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper466.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper552.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "paper/paper582.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "plastic/plastic26.jpg",
+      "reason": "dHash 视觉近似（汉明距离 <= 1）"
+    },
+    {
+      "file": "plastic/plastic152.jpg",
+      "reason": "SHA-256 精确重复"
+    },
+    {
+      "file": "plastic/plastic332.jpg",
+      "reason": "SHA-256 精确重复"
+    }
+  ]
+}
